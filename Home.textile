@@ -1,4 +1,4 @@
-Welcome to the k8s_git wiki!
+<pre><code></code></pre>Welcome to the k8s_git wiki!
 쿠버네티스 관련 기술 질문 50개와 답변을 외우기 쉽게 간략하게 정리했습니다. 각 질문에 대해 더 자세한 내용이 필요하시면 추가 질문을 해주세요.
 
 주요 개념 (15개)
@@ -117,4 +117,4 @@ Ansible: 서버 구성 관리 및 애플리케이션 배포를 자동화합니�
 4. 구축 및 운영 예시:
 
 온프레미스 (kubeadm): kubeadm init, kubeadm join 명령어를 사용하여 마스터 노드와 워커 노드를 설정하고, CNI 플러그인을 설치합니다. kubectl을 사용하여 Pod, Deployment, Service 등을 생성하고 관리합니다.
-클라우드 (AWS EKS): aws eks create-cluster 명령어를 사용하여 클러스터를 생성하고, 노드 그룹을 추가합니다. kubectl 명령어를 사용하여 Pod, Deployment, Service 등을 생성하고 관리합니다. AWS 콘솔 또는 CLI를 사용하여 클러스터를 모니터링하고 관리합니다.
+클라우드 (AWS EKS): aws eks create-cluster 명령어를 사용하여 클러스터를 생성하고, 노드 그룹을 추가합니다. kubectl 명령어를 사용하여 Pod, Deployment, Service 등을 생성하고 관리합니다. AWS 콘솔 또는 CLI를 사용하여 클러스터를 모니터링하고 관리합니다.<pre><code></code></pre>
